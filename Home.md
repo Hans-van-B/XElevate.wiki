@@ -6,4 +6,5 @@ It can also
 * Fix the Subst drive it was stared from
 In order to be able to do this, the program uses a startup bat file in C:\Temp\..
 
-See the command-line help for more information.
+See the [command-line help](https://github.com/Hans-van-B/XElevate/wiki/Command-line-help) for more information.
+
