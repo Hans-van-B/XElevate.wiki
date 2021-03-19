@@ -8,31 +8,31 @@
  also network drives may be missing, including the one you started from  
  This program should be able to handle these issues  
   
-` XElevate [param] <Executable> [Executable-Arguments]  `
+ XElevate [param] <Executable> [Executable-Arguments]  
   
- `XElevate paramaters:  `
-  `-b  = Be Brief (Less information in the console)  `
-  `-c  = Transfer the environment complete  `
-        `Including: PROCESSOR_ARCHITECTURE, USERNAME  `
-  `-d  = Set Debug In Elevated Environment  `
-  `-e  = Transfer the environment to the elevated process  `
-  `-h  = Help  (or --help or /h or /?)  `
-  `-i  = Disable Launch-File Indexing  `
-  `-k  = Starts the the %COMSPEC% environment variable value and  `
-        `executes <Executable> in it  `
-  `-m  = Start Minimized  `
-  `-p  = Pause before closing the elevated process  `
-  `-q  = Quet, does not show information in the console  `
-  `-r  = Redirect the output to the XElevate log filev`
-  `-v  = Verbose (Increase logged information)v`
-  `-q  = Be quiet  `
-  `-w  = Wait For Launched Process to finishv`
-  `-x  = Explicitly exit the process.  `
+ XElevate paramaters:  
+  -b  = Be Brief (Less information in the console)  
+  -c  = Transfer the environment complete  
+        Including: PROCESSOR_ARCHITECTURE, USERNAME  
+  -d  = Set Debug In Elevated Environment  
+  -e  = Transfer the environment to the elevated process  
+  -h  = Help  (or --help or /h or /?)  
+  -i  = Disable Launch-File Indexing  
+  -k  = Starts the the %COMSPEC% environment variable value and  
+        executes <Executable> in it  
+  -m  = Start Minimized  
+  -p  = Pause before closing the elevated process  
+  -q  = Quet, does not show information in the console  
+  -r  = Redirect the output to the XElevate log filev
+  -v  = Verbose (Increase logged information)v
+  -q  = Be quiet  
+  -w  = Wait For Launched Process to finishv
+  -x  = Explicitly exit the process.  
   
- `--cv = Console verbose, Verbose towards the console  `
- `--fmd= Fix Mapped network Drive if it is missing in the elevated process  `
- `--w  = Set the wait time at the end of the elevated process  `
-        `--w=0 disables the wait, --w=3 is the defailt  `
+ --cv = Console verbose, Verbose towards the console  
+ --fmd= Fix Mapped network Drive if it is missing in the elevated process  
+ --w  = Set the wait time at the end of the elevated process  
+        --w=0 disables the wait, --w=3 is the defailt  
   
  Examples:  
  Display Help:  
